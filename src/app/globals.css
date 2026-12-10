@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #080808;
+  --bg-charcoal: #121212;
+  --gold-primary: #b38b45;
+  --gold-light: #d4af6a;
+  --gold-bright: #e8cc8c;
+  --gold-dark: #856328;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: #f4f1ea;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: #f4f1ea;
+  overflow-x: hidden;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3dca2 0%, #d4af6a 45%, #b38b45 75%, #8a682d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #c59b4e 0%, #e5c682 50%, #b38b45 100%);
+  color: #080808;
+  transition: transform 0.2s ease, box-shadow 0.25s ease;
+}
+
+.gold-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(179, 139, 69, 0.28);
+}
+
+.gold-border-glow {
+  border: 1px solid rgba(179, 139, 69, 0.28);
+  box-shadow: 0 0 40px rgba(179, 139, 69, 0.07);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2417;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b38b45;
+}
